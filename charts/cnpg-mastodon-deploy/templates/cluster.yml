@@ -49,6 +49,10 @@ spec:
       postInitSQL:
         {{- toYaml . | nindent 8}}
       {{- end }}
+  {{- with .Values.externalClusters }}
+  externalClusters:
+    {{- toYaml . | nindent 4}}
+  {{- end }}
   {{- with .Values.cluster.managedRoles }}
   managed:
     roles:
@@ -56,6 +60,9 @@ spec:
   {{- end }}
   storage:
     size: {{ .Values.cluster.storage }}
+    {{- with .Values.cluster.storageClass }}
+    storageClass: {{ . }}
+    {{- end }}
   postgresql:
     parameters:
       pg_stat_statements.track: all

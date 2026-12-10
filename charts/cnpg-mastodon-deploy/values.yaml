@@ -51,8 +51,9 @@ cluster:
   # Managed roles to add to the cluster
   managedRoles: []
 
-  # Volume size for the cluster pods
+  # Volume size & storage class for the cluster pods
   storage: 25Gi
+  storageClass: ""
 
   # Any additional databases to create
   databases: []
@@ -88,6 +89,9 @@ backup:
 
   # How long to keep backups for.
   retentionPolicy: "14d"
+
+# Any external clusters to define
+externalClusters: []
 
 # Connection pooler
 pooler:
