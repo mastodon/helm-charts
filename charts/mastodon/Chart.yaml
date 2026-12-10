@@ -8,5 +8,5 @@ maintainers:
     url: https://joinmastodon.org
 icon: https://avatars.githubusercontent.com/u/24979032
 type: application
-version: 2.0.0
-appVersion: "v5.0.0"
+version: 2.0.1
+appVersion: "v5.0.1"
