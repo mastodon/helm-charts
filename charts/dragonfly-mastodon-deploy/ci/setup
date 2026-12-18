@@ -3,9 +3,9 @@ set -e
 
 echo "##### Installing databases #####"
 echo
-kubectl create namespace dragonflydb-operator-system
+kubectl create namespace dragonfly-operator-system
 kubectl apply \
-    -n dragonflydb-operator-system \
+    -n dragonfly-operator-system \
     -f https://raw.githubusercontent.com/dragonflydb/dragonfly-operator/main/manifests/dragonfly-operator.yaml
-kubectl -n dragonflydb-operator-system rollout status deployment/dragonflydb-operator
+kubectl -n dragonfly-operator-system rollout status deployment/dragonflydb-operator
 kubectl apply -n default -f charts/fediscoverer/ci/test-secret.yaml
