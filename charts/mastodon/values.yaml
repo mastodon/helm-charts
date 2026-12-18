@@ -365,6 +365,9 @@ mastodon:
         resources: {}
 
         # Applied in addition to previously-defined values.
+        lables: {}
+        podAnnotations: {}
+        podLabels: {}
         extraContainers: []
 
     # Specify extra environment variables to be added to Sidekiq pods.
@@ -736,6 +739,10 @@ mastodon:
   # The specified ConfigMap should contain the additional environment variables
   # in key-value format.
   extraEnvFrom: ""
+
+  # Specify extra environment variables to be added to all Mastodon pods that
+  # are defined in kubernetes Secrets.
+  extraSecretFrom: ""
 
 serviceAccount:
   create: true

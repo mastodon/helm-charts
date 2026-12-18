@@ -15,6 +15,13 @@ imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
 
+# Install/upgrade hooks.
+hooks:
+
+  # Whether to run database migrations.
+  dbMigrate:
+    enabled: true
+
 # App-wide configuration
 config:
 
@@ -48,6 +55,12 @@ config:
         name: postgresql-auth
         key: password
 
+    # In case the database is sitting behind a connection pooler, direct
+    # connection information needs to be provided for automatic migrations.
+    direct:
+      host: ""
+      port: 0
+
   # Whether to enable JSON logging
   jsonLogging: true
 
@@ -71,7 +84,20 @@ web:
 
   # Additional environment variables to set for all web pods.
   # Applied in additional to global env values.
-  env: {}
+  env: []
+
+  # Open Telemetry configuration for web pods.
+  # Overrides global settings.
+  otel:
+    enabled: null
+    exporterUri: ""
+    serviceName: ""
+
+  # Web-specific pod customizations. Overrides global values.
+  resources: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
 
 # Configuration for job pods
 jobs:
@@ -93,16 +119,41 @@ jobs:
 
   # Additional environment variables to set for all job pods.
   # Applied in additional to global env values.
-  env: {}
+  env: []
+
+  # Open Telemetry configuration for web pods.
+  # Overrides global settings.
+  otel:
+    enabled: null
+    exporterUri: ""
+    serviceName: ""
+
+  # Job-specific pod customizations. Overrides global values.
+  resources: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
 
 # Additional environment variables to set for all pods.
-env: {}
+env: []
 
 # Whether to enable the prometheus exporter for monitoring
 metrics:
   prometheus:
     enabled: false
     port: 9394
+
+# Open Telemetry configuration for all deployments. Component-specific
+# configuration will override these values.
+otel:
+  enabled: false
+
+  # Address of the collector to send metrics to.
+  exporterUri: ""
+
+  # Service name for OTEL to use when sending metrics.
+  # Defaults to 'fediscoverer' when not set.
+  serviceName: ""
 
 podAnnotations: {}
 
