@@ -1,0 +1,15 @@
+#!/bin/bash
+set -e
+
+echo "##### Adding Helm Repositories #####"
+echo
+helm repo add dragonfly https://ghcr.io/dragonflydb/dragonfly-operator/helm
+
+echo "##### Installing databases #####"
+echo
+helm install dragonflydb-operator dragonfly/dragonfly-operator \
+    --namespace dragonflydb-operator-system \
+    --create-namespace \
+    --hide-notes
+kubectl -n dragonflydb-operator-system rollout status deployment/dragonflydb-operator
+kubectl apply -n default -f charts/fediscoverer/ci/test-secret.yaml
