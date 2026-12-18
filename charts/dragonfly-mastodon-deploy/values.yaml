@@ -26,6 +26,7 @@ separate: false
 snapshot:
   cron: "*/5 * * * *"      # Every 5 minutes
   storage: 20Gi
+  storageClass: ""
 
 # Additional arguments to add to the process.
 args: []

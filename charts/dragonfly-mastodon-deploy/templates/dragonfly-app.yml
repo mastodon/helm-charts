@@ -36,6 +36,9 @@ spec:
     persistentVolumeClaimSpec:
       accessModes:
       - ReadWriteOnce
+      {{- with .Values.snapshot.storageClass }}
+      storageClassName: {{ . }}
+      {{- end }}
       resources:
         requests:
           storage: {{ .Values.snapshot.storage }}
