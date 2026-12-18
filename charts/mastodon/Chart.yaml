@@ -1,0 +1,12 @@
+apiVersion: v2
+name: mastodon
+description: |
+  Mastodon is a free, open-source social network server based on ActivityPub.
+home: https://joinmastodon.org
+maintainers:
+  - name: Mastodon
+    url: https://joinmastodon.org
+icon: https://avatars.githubusercontent.com/u/24979032
+type: application
+version: 2.0.3
+appVersion: "v5.0.3"
