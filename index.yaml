@@ -193,6 +193,21 @@ entries:
     version: 0.1.0
   mastodon:
   - apiVersion: v2
+    appVersion: v5.0.4
+    created: "2026-12-18T13:53:17.20750118Z"
+    description: 'Mastodon is a free, open-source social network server based on ActivityPub. '
+    digest: 9ed220fcf30eaf15990e05959cc0e315ed77d94b22b748d9d11c0a5493aa7758
+    home: https://joinmastodon.org
+    icon: https://avatars.githubusercontent.com/u/24979032
+    maintainers:
+    - name: Mastodon
+      url: https://joinmastodon.org
+    name: mastodon
+    type: application
+    urls:
+    - https://github.com/mastodon/helm-charts/releases/download/mastodon-2.0.4/mastodon-2.0.4.tgz
+    version: 2.0.4
+  - apiVersion: v2
     appVersion: v5.0.3
     created: "2026-12-17T16:54:35.305764135Z"
     description: 'Mastodon is a free, open-source social network server based on ActivityPub. '
@@ -1127,4 +1142,4 @@ entries:
     urls:
     - https://github.com/mastodon/helm-charts/releases/download/pgcat-0.1.0/pgcat-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-17T16:54:35.305930776Z"
+generated: "2026-12-18T13:53:17.207777725Z"
