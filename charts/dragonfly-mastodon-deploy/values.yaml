@@ -16,7 +16,7 @@ fullnameOverride: ""
 
 # Whether to enable password authentication.
 authentication:
-  secret:
+  secret: ""
   key: password
 
 # Whether we should use separate dragonflies for app and sidekiq
