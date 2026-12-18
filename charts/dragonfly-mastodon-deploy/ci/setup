@@ -3,7 +3,7 @@ set -e
 
 echo "##### Installing databases #####"
 echo
-helm install dragonflydb-operator oci://ghcr.io/dragonflydb/dragonfly-operator/helm/dragonfly-operator \
+helm install dragonflydb-operator oci://ghcr.io/dragonflydb/dragonfly-operator/helm \
     --namespace dragonflydb-operator-system \
     --create-namespace \
     --hide-notes
