@@ -33,7 +33,7 @@ spec:
     persistentVolumeClaimSpec:
       accessModes:
       - ReadWriteOnce
-      {{- with .Values.snapshot.storageClass }}
+      {{- with coalesce .Values.sidekiq.snapshot.storageClass .Values.snapshot.storageClass }}
       storageClassName: {{ . }}
       {{- end }}
       resources:

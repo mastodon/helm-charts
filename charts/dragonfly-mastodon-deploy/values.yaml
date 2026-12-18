@@ -44,3 +44,23 @@ resources: {}
   #   memory: 128Mi
 
 nodeSelector: {}
+
+# Per-instance configuration.
+# These values will override global values above.
+app:
+  snapshot:
+    cron: ""
+    storage: ""
+    storageClass: ""
+
+sidekiq:
+  snapshot:
+    cron: ""
+    storage: ""
+    storageClass: ""
+
+cache:
+  snapshot:
+    cron: ""
+    storage: ""
+    storageClass: ""
