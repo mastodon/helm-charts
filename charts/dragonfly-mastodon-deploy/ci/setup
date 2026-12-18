@@ -8,5 +8,5 @@ kubectl apply \
     -n dragonfly-operator-system \
     --server-side=true \
     -f https://raw.githubusercontent.com/dragonflydb/dragonfly-operator/main/manifests/dragonfly-operator.yaml
-kubectl -n dragonfly-operator-system rollout status deployment/dragonflydb-operator
+kubectl -n dragonfly-operator-system rollout status deployment/dragonfly-operator-controller-manager
 kubectl apply -n default -f charts/fediscoverer/ci/test-secret.yaml
