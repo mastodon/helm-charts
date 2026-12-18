@@ -1,13 +1,9 @@
 #!/bin/bash
 set -e
 
-echo "##### Adding Helm Repositories #####"
-echo
-helm repo add dragonfly https://ghcr.io/dragonflydb/dragonfly-operator/helm
-
 echo "##### Installing databases #####"
 echo
-helm install dragonflydb-operator dragonfly/dragonfly-operator \
+helm install dragonflydb-operator oci://ghcr.io/dragonflydb/dragonfly-operator/helm/dragonfly-operator \
     --namespace dragonflydb-operator-system \
     --create-namespace \
     --hide-notes
