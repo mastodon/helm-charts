@@ -1,5 +1,20 @@
 apiVersion: v1
 entries:
+  cnpg-mastodon-deploy:
+  - apiVersion: v2
+    appVersion: "19.0"
+    created: "2026-12-22T14:33:03.253538562Z"
+    description: A deployment of a CloudNativePG cluster for Mastodon instances.
+    digest: 10998d66d53261c40904e758cca21355c5b15d3f5bf038d2e722e7e621d17f1b
+    home: https://joinmastodon.org
+    maintainers:
+    - name: Mastodon
+      url: https://joinmastodon.org
+    name: cnpg-mastodon-deploy
+    type: application
+    urls:
+    - https://github.com/mastodon/helm-charts/releases/download/cnpg-mastodon-deploy-0.1.1/cnpg-mastodon-deploy-0.1.1.tgz
+    version: 0.1.1
   dragonfly-mastodon-deploy:
   - apiVersion: v2
     appVersion: v1.31.2
@@ -1157,4 +1172,4 @@ entries:
     urls:
     - https://github.com/mastodon/helm-charts/releases/download/pgcat-0.1.0/pgcat-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T13:50:48.738944518Z"
+generated: "2026-12-22T14:33:03.253740412Z"
