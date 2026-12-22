@@ -1,0 +1,10 @@
+apiVersion: v2
+name: dragonfly-mastodon-deploy
+description: Dragonfly deployments for a Mastodon app.
+home: https://joinmastodon.org
+maintainers:
+  - name: Mastodon
+    url: https://joinmastodon.org
+type: application
+version: 0.2.0
+appVersion: "v1.31.2"
