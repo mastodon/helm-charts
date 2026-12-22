@@ -7,4 +7,4 @@ maintainers:
   - name: Mastodon
     url: https://joinmastodon.org
 version: 0.1.1
-appVersion: "17.5"
+appVersion: "19.0"
