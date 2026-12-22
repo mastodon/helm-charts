@@ -6,5 +6,5 @@ home: https://joinmastodon.org
 maintainers:
   - name: Mastodon
     url: https://joinmastodon.org
-version: 0.1.0
+version: 0.1.1
 appVersion: "17.5"
